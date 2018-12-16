@@ -13,3 +13,12 @@ Files:
       c) styles.css: style sheet for the website
   7. requirements.txt: contains list of python package for this project
 
+
+Concepts:
+* Gaussian Mixture Model:
+* BIC Score:
+* Silhouette Score:
+* TF IDF Weighting:
+* Cosine Similarity:
+
+
